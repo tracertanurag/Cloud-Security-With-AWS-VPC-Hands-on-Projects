@@ -274,7 +274,9 @@ Replace the username and private IP with the values for your instance.
 
 Do not copy your PEM private key to the bastion host.
 
-**Screenshot :** Terminal showing the SSH session from the bastion host to the private EC2. `<img width="1021" height="923" alt="Screenshot 2026-12-09 183636" src="https://github.com/user-attachments/assets/539266e2-d4b5-472a-b4d9-095452b67f52" />
+**Screenshot :** Terminal showing the SSH session from the bastion host to the private EC2. 
+
+<img width="1021" height="923" alt="Screenshot 2026-12-09 183636" src="https://github.com/user-attachments/assets/539266e2-d4b5-472a-b4d9-095452b67f52" />
 `.
 
 ## 10. Step 8 — Verify the private EC2 session
