@@ -1,4 +1,4 @@
-# Connect to a Private EC2 Instance from a Public EC2 Instance (Bastion Host)
+# Connect to a Private EC2 Instance from a Public EC2 Instance (Bastion Host).
 
 > **Lab objective:** Connect securely from a Windows workstation to a private EC2 instance by first connecting to a public EC2 instance that acts as a bastion host.
 >
