@@ -1,0 +1,6 @@
+# Never commit SSH keys or credentials
+*.pem
+*.ppk
+*.key
+.aws/
+*.env
