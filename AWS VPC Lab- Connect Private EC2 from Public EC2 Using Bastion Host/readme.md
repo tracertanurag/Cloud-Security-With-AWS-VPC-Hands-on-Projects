@@ -107,7 +107,8 @@ The route to the Internet Gateway, together with a public IPv4 address and suita
 
 **Screenshot :** Public route table showing both the `local` route and the default route to the Internet Gateway.
 
- <img width="1657" height="528" alt="Screenshot 2026-12-10 130136" src="https://github.com/user-attachments/assets/1c732361-9666-4951-9f3f-3b513e9c3c6e" />
+ <img width="1657" height="528" alt="image" src="https://github.com/user-attachments/assets/72512721-00f8-428a-bb19-35b40bc90e5a" />
+
 
 
 ## 5. Step 3 — Check the private route table
