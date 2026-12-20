@@ -126,7 +126,8 @@ A NAT Gateway is **not required** for SSH communication from the public EC2 to t
 
 **Screenshot :** Private route table showing the local route and private subnet association.
 
-<img width="1637" height="417" alt="image" src="https://github.com/user-attachments/assets/4c8a2c23-ed63-4314-8ef5-cd2502375b7f" />
+<img width="1637" height="417" alt="image" src="https://github.com/user-attachments/assets/b5c46cc5-de53-4179-ac57-96c31977d94d" />
+
 
 
 ## 6. Step 4 — Configure security groups
